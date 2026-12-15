@@ -124,7 +124,7 @@ experiment:
   max_iterations: 100
   population_size: 30
   random_seed: 42
-  target_fitness: 0.15          
+  target_fitness: 0.275          
   early_stop_patience: 20       
   early_stop_tolerance: 1.0e-5
 
